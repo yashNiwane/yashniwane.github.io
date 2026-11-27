@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.indoproperty",
+      "sha256_cert_fingerprints": [
+        "B6:6C:25:78:93:25:14:14:7F:EC:8E:02:75:63:35:9E:A5:B7:56:0A:1C:53:B8:EB:EF:CB:4C:CE:4F:4D:B0:E4"
+      ]
+    }
+  }
+]
